@@ -24,5 +24,15 @@ Died: March 17 1956
 
 Noble prize in chemistry 1935 artificial radioactivity 
 Collège Sévigné 1912-1914
-Irène became Doctor of Science in 1925
+Irène became Doctor of Science in 1925 (alpha decay of polonium) 
+
+Lise Meitner: 
+Born: November 7 1878Vienna, Austria-Hungary
+Died: October 27 1968 Cambridge, England
+
+physics professor and a department head at the Kaiser Wilhelm Institute
+she was the first woman to become a full professor of physics in Germany 
+
+
+
 
